@@ -1,0 +1,9 @@
+.venv/
+run/
+__pycache__/
+.ruff_cache/
+.env
+.DS_Store
+*.mp4
+*.webm
+*.mkv
